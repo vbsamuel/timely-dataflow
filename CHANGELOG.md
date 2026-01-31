@@ -2,6 +2,293 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.19.1](https://github.com/vbsamuel/timely-dataflow/compare/timely-v0.19.0...timely-v0.19.1) - 2026-01-31
+
+### Fixed
+
+- fixes 390 ([#391](https://github.com/vbsamuel/timely-dataflow/pull/391))
+- fix build warnings
+- fixes #176
+- fixes #40
+- fix to parameters in example with cargo run
+
+### Other
+
+- release ([#643](https://github.com/vbsamuel/timely-dataflow/pull/643))
+- Use `dep` syntax with `getopts` ([#591](https://github.com/vbsamuel/timely-dataflow/pull/591))
+- Make Buffer::push_into private ([#649](https://github.com/vbsamuel/timely-dataflow/pull/649))
+- Remove columnation and flatcontainer deps ([#647](https://github.com/vbsamuel/timely-dataflow/pull/647))
+- release ([#640](https://github.com/vbsamuel/timely-dataflow/pull/640))
+- Update columnar to 0.3, make workspace dependency ([#639](https://github.com/vbsamuel/timely-dataflow/pull/639))
+- release ([#634](https://github.com/vbsamuel/timely-dataflow/pull/634))
+- Update columnar to 0.3, and columnar example ([#635](https://github.com/vbsamuel/timely-dataflow/pull/635))
+- Convert Write::write to Write::write_all ([#636](https://github.com/vbsamuel/timely-dataflow/pull/636))
+- Introduce foundation for broadcast channel ([#633](https://github.com/vbsamuel/timely-dataflow/pull/633))
+- *(timely)* release v0.17.1 ([#631](https://github.com/vbsamuel/timely-dataflow/pull/631))
+- Derive ord/eq traits for Product's columnar variant ([#630](https://github.com/vbsamuel/timely-dataflow/pull/630))
+- *(timely)* release v0.17.0 ([#625](https://github.com/vbsamuel/timely-dataflow/pull/625))
+- Move opinions about reachability logging into TrackerLogger ([#629](https://github.com/vbsamuel/timely-dataflow/pull/629))
+- Align `Bytesable` messages to `u64` ([#614](https://github.com/vbsamuel/timely-dataflow/pull/614))
+- Flatten reachability logging, log identifier ([#628](https://github.com/vbsamuel/timely-dataflow/pull/628))
+- Log operator summaries using clever approach ([#626](https://github.com/vbsamuel/timely-dataflow/pull/626))
+- Allow event iterators to surface owned data ([#627](https://github.com/vbsamuel/timely-dataflow/pull/627))
+- Typed logging ([#624](https://github.com/vbsamuel/timely-dataflow/pull/624))
+- release ([#618](https://github.com/vbsamuel/timely-dataflow/pull/618))
+- Avoid allocation in progcaster ([#622](https://github.com/vbsamuel/timely-dataflow/pull/622))
+- Log action can distinguish data from flush ([#619](https://github.com/vbsamuel/timely-dataflow/pull/619))
+- give_container for arbitrary container builders ([#621](https://github.com/vbsamuel/timely-dataflow/pull/621))
+- Add an is_empty check before retrieving elapsed time. ([#620](https://github.com/vbsamuel/timely-dataflow/pull/620))
+- Correct documentation for execute_from_args ([#617](https://github.com/vbsamuel/timely-dataflow/pull/617))
+- release ([#613](https://github.com/vbsamuel/timely-dataflow/pull/613))
+- Define loggers in terms of container builders ([#615](https://github.com/vbsamuel/timely-dataflow/pull/615))
+- Remove SizableContainer requirement from partition ([#612](https://github.com/vbsamuel/timely-dataflow/pull/612))
+- release v0.15.1 ([#609](https://github.com/vbsamuel/timely-dataflow/pull/609))
+- Remove worker identifier from logging ([#533](https://github.com/vbsamuel/timely-dataflow/pull/533))
+- add `.partition()` for `StreamCore` ([#610](https://github.com/vbsamuel/timely-dataflow/pull/610))
+- Update columnar ([#611](https://github.com/vbsamuel/timely-dataflow/pull/611))
+- Introduce columnar and derive extensively ([#608](https://github.com/vbsamuel/timely-dataflow/pull/608))
+- release ([#602](https://github.com/vbsamuel/timely-dataflow/pull/602))
+- Prefer byteorder in place of bincode ([#607](https://github.com/vbsamuel/timely-dataflow/pull/607))
+- Use help from columnar 0.1.1 ([#606](https://github.com/vbsamuel/timely-dataflow/pull/606))
+- Reorganize `Container` traits ([#605](https://github.com/vbsamuel/timely-dataflow/pull/605))
+- Robustify potential Bytes alignment
+- Correct bincode call to use and update reader
+- Demonstrate `columnar` stuff ([#586](https://github.com/vbsamuel/timely-dataflow/pull/586))
+- Allow containers to specify their own serialization ([#604](https://github.com/vbsamuel/timely-dataflow/pull/604))
+- Remove Container: Clone + 'static ([#540](https://github.com/vbsamuel/timely-dataflow/pull/540))
+- Apply various Clippy recommendations ([#603](https://github.com/vbsamuel/timely-dataflow/pull/603))
+- Several improvements around `Bytesable` and `Message`. ([#601](https://github.com/vbsamuel/timely-dataflow/pull/601))
+- *(timely)* release v0.14.1 ([#600](https://github.com/vbsamuel/timely-dataflow/pull/600))
+- Public Message type ([#599](https://github.com/vbsamuel/timely-dataflow/pull/599))
+- release ([#595](https://github.com/vbsamuel/timely-dataflow/pull/595))
+- Move opinions about encoding from `communication` to `timely`. ([#597](https://github.com/vbsamuel/timely-dataflow/pull/597))
+- Rust updates, better doc testing ([#598](https://github.com/vbsamuel/timely-dataflow/pull/598))
+- Simplify communication `Message` type ([#596](https://github.com/vbsamuel/timely-dataflow/pull/596))
+- release ([#594](https://github.com/vbsamuel/timely-dataflow/pull/594))
+- Allow viewing of next dataflow-unique identifier ([#593](https://github.com/vbsamuel/timely-dataflow/pull/593))
+- Improve docs. ([#590](https://github.com/vbsamuel/timely-dataflow/pull/590))
+- Fix typos. ([#588](https://github.com/vbsamuel/timely-dataflow/pull/588))
+- Switch to serde's derive feature, update Rust to 2021 ([#585](https://github.com/vbsamuel/timely-dataflow/pull/585))
+- Remove `abomonation` to reduce unsoundness ([#575](https://github.com/vbsamuel/timely-dataflow/pull/575))
+- Shared reference-counted operator path ([#582](https://github.com/vbsamuel/timely-dataflow/pull/582))
+- Avoid temporary allocations by improved APIs ([#580](https://github.com/vbsamuel/timely-dataflow/pull/580))
+- Introduce SmallVec for small allocations ([#581](https://github.com/vbsamuel/timely-dataflow/pull/581))
+- Point `examples/hello.rs` into `/timely` folder to fix broken link from README.md ([#578](https://github.com/vbsamuel/timely-dataflow/pull/578))
+- s/if the contain/if they contain/ ([#576](https://github.com/vbsamuel/timely-dataflow/pull/576))
+- Fix flatcontainer example ([#573](https://github.com/vbsamuel/timely-dataflow/pull/573))
+- Bump flatcontainer to 0.5 ([#572](https://github.com/vbsamuel/timely-dataflow/pull/572))
+- Clone for Config and other improvements ([#571](https://github.com/vbsamuel/timely-dataflow/pull/571))
+- Rework container builder to use push into ([#569](https://github.com/vbsamuel/timely-dataflow/pull/569))
+- Product with flatcontainer ([#570](https://github.com/vbsamuel/timely-dataflow/pull/570))
+- PushInto targets container instead of item ([#566](https://github.com/vbsamuel/timely-dataflow/pull/566))
+- PartialOrder with Rhs type parameter ([#565](https://github.com/vbsamuel/timely-dataflow/pull/565))
+- Move OutputHandleCore::cease to more general impl ([#563](https://github.com/vbsamuel/timely-dataflow/pull/563))
+- Container builder ([#562](https://github.com/vbsamuel/timely-dataflow/pull/562))
+- Correct flatcontainer.rs glitch I introduced ([#558](https://github.com/vbsamuel/timely-dataflow/pull/558))
+- Move `capture/` to `core::capture/` ([#557](https://github.com/vbsamuel/timely-dataflow/pull/557))
+- Introduce FlatContainer, container function for hinting ([#556](https://github.com/vbsamuel/timely-dataflow/pull/556))
+- Update more core operators ([#555](https://github.com/vbsamuel/timely-dataflow/pull/555))
+- Remove EnterAt, migrate enterleave.rs ([#554](https://github.com/vbsamuel/timely-dataflow/pull/554))
+- Operator movement (into `core`) ([#553](https://github.com/vbsamuel/timely-dataflow/pull/553))
+- Change generic variable for containers from D to C ([#552](https://github.com/vbsamuel/timely-dataflow/pull/552))
+- Rename internal `Core` variants ([#551](https://github.com/vbsamuel/timely-dataflow/pull/551))
+- Container GATs, improve traits ([#541](https://github.com/vbsamuel/timely-dataflow/pull/541))
+- Revert "async: relax requirements of supplied streams ([#401](https://github.com/vbsamuel/timely-dataflow/pull/401))" ([#546](https://github.com/vbsamuel/timely-dataflow/pull/546))
+- Activate only by channel ID ([#526](https://github.com/vbsamuel/timely-dataflow/pull/526))
+- Tidy warnings ([#542](https://github.com/vbsamuel/timely-dataflow/pull/542))
+- Probe only retains weak handle to Rc ([#543](https://github.com/vbsamuel/timely-dataflow/pull/543))
+- Manual Antichain::default to avoid bounds ([#537](https://github.com/vbsamuel/timely-dataflow/pull/537))
+- Insert an element by reference into an antichain ([#536](https://github.com/vbsamuel/timely-dataflow/pull/536))
+- Implement Columnation for Product ([#535](https://github.com/vbsamuel/timely-dataflow/pull/535))
+- Drop implementation for Tracker ([#517](https://github.com/vbsamuel/timely-dataflow/pull/517))
+- add missing Refines implementation for tuples ([#527](https://github.com/vbsamuel/timely-dataflow/pull/527))
+- input handles: give empty containers to operators
+- Only push if message non-empty
+- Log messages over enter/leave channels ([#507](https://github.com/vbsamuel/timely-dataflow/pull/507))
+- Inline give for Buffer ([#511](https://github.com/vbsamuel/timely-dataflow/pull/511))
+- Fix typo ([#506](https://github.com/vbsamuel/timely-dataflow/pull/506))
+- Back Mutableantichain by ChangeBatch ([#505](https://github.com/vbsamuel/timely-dataflow/pull/505))
+- Validate timestamp summary before forming capability ([#497](https://github.com/vbsamuel/timely-dataflow/pull/497))
+- unconstrained lifetime for `CapabilityRef` ([#491](https://github.com/vbsamuel/timely-dataflow/pull/491))
+- Add cease to output handles ([#496](https://github.com/vbsamuel/timely-dataflow/pull/496))
+- Activate operators that may want to shut down ([#488](https://github.com/vbsamuel/timely-dataflow/pull/488))
+- updated consumed counts after capabilityrefs are dropped ([#429](https://github.com/vbsamuel/timely-dataflow/pull/429))
+- Container-invariant Exchange ([#476](https://github.com/vbsamuel/timely-dataflow/pull/476))
+- Container-invariant Reclock operator ([#474](https://github.com/vbsamuel/timely-dataflow/pull/474))
+- Container-invariant BranchWhen operator ([#477](https://github.com/vbsamuel/timely-dataflow/pull/477))
+- Derive Clone for activators ([#481](https://github.com/vbsamuel/timely-dataflow/pull/481))
+- Turn a stream of data into a stream of shared data ([#471](https://github.com/vbsamuel/timely-dataflow/pull/471))
+- Open the Inspect trait for more stream kinds ([#472](https://github.com/vbsamuel/timely-dataflow/pull/472))
+- Avoid spinning when workers have no dataflows ([#463](https://github.com/vbsamuel/timely-dataflow/pull/463))
+- Antichain `FromIterator` implementations ([#459](https://github.com/vbsamuel/timely-dataflow/pull/459))
+- Add option conversions for totally ordered antichains ([#458](https://github.com/vbsamuel/timely-dataflow/pull/458))
+- remove one layer of boxing ([#456](https://github.com/vbsamuel/timely-dataflow/pull/456))
+- Add a tuple timestamp ([#455](https://github.com/vbsamuel/timely-dataflow/pull/455))
+- implement Hash for Antichain<T> when T is Ord+Hash ([#454](https://github.com/vbsamuel/timely-dataflow/pull/454))
+- Add From impls for MutableAntichain
+- Derive (De)serialize for EventCore ([#451](https://github.com/vbsamuel/timely-dataflow/pull/451))
+- enterleave should not depend on command line args ([#450](https://github.com/vbsamuel/timely-dataflow/pull/450))
+- Correct references in doc comments ([#447](https://github.com/vbsamuel/timely-dataflow/pull/447))
+- Implement TotalOrder for totally ordered things ([#449](https://github.com/vbsamuel/timely-dataflow/pull/449))
+- Exchange operator can take FnMut ([#445](https://github.com/vbsamuel/timely-dataflow/pull/445))
+- Container stream (without Allocation) ([#426](https://github.com/vbsamuel/timely-dataflow/pull/426))
+- remove redundant `Error` impl ([#443](https://github.com/vbsamuel/timely-dataflow/pull/443))
+- Update rand to 0.8 ([#436](https://github.com/vbsamuel/timely-dataflow/pull/436))
+- De-duplicate partitioning logic ([#434](https://github.com/vbsamuel/timely-dataflow/pull/434))
+- Improve comments
+- Promote non-preallocating exchange to default
+- Remove LazyExhange, rename eager to NonRetainingExchange
+- Unify all exchange variants to generic impl
+- Eagerly deallocating exchange pusher
+- Add the LazyExchange type
+- remove references to `limit`
+- Explicitly implement Clone for Antichain ([#419](https://github.com/vbsamuel/timely-dataflow/pull/419))
+- relax requirements of supplied streams ([#401](https://github.com/vbsamuel/timely-dataflow/pull/401))
+- Introduce inspect_core operator ([#418](https://github.com/vbsamuel/timely-dataflow/pull/418))
+- Fix error message on capability downgrade ([#417](https://github.com/vbsamuel/timely-dataflow/pull/417))
+- Base message default length off element size ([#403](https://github.com/vbsamuel/timely-dataflow/pull/403))
+- Fix #395: Add next_count returning the notification count ([#396](https://github.com/vbsamuel/timely-dataflow/pull/396))
+- Added debug implementations for a bunch of types ([#387](https://github.com/vbsamuel/timely-dataflow/pull/387))
+- Antichain helper implementations ([#389](https://github.com/vbsamuel/timely-dataflow/pull/389))
+- add Antichain::into_elements ([#388](https://github.com/vbsamuel/timely-dataflow/pull/388))
+- Fix ability to eliminate getopts dep ([#385](https://github.com/vbsamuel/timely-dataflow/pull/385))
+- Worked on Capability egronomics ([#384](https://github.com/vbsamuel/timely-dataflow/pull/384))
+- Fixed bug in Subgraph::get_internal_summary() ([#383](https://github.com/vbsamuel/timely-dataflow/pull/383))
+- Usability and performance tweaks ([#379](https://github.com/vbsamuel/timely-dataflow/pull/379))
+- activate scopes when data enter ([#378](https://github.com/vbsamuel/timely-dataflow/pull/378))
+- Reachability logging ([#375](https://github.com/vbsamuel/timely-dataflow/pull/375))
+- small change, and test ci ([#364](https://github.com/vbsamuel/timely-dataflow/pull/364))
+- do not rename operator on shutdown
+- Reduce the amount of cloning in `reachability.rs` ([#374](https://github.com/vbsamuel/timely-dataflow/pull/374))
+- 0.12 changes ([#372](https://github.com/vbsamuel/timely-dataflow/pull/372))
+- Pre-allocate vectors ([#370](https://github.com/vbsamuel/timely-dataflow/pull/370))
+- Correctly propagate worker config ([#371](https://github.com/vbsamuel/timely-dataflow/pull/371))
+- Implemented Debug for Stream ([#361](https://github.com/vbsamuel/timely-dataflow/pull/361))
+- Add support for native async stream sources ([#357](https://github.com/vbsamuel/timely-dataflow/pull/357))
+- add Worker::step_or_park_while ([#363](https://github.com/vbsamuel/timely-dataflow/pull/363))
+- Accept frontier changes in subgraph set-up ([#360](https://github.com/vbsamuel/timely-dataflow/pull/360))
+- Fix the link to timely-dataflow documentation ([#354](https://github.com/vbsamuel/timely-dataflow/pull/354))
+- Actually log progress updates ([#352](https://github.com/vbsamuel/timely-dataflow/pull/352))
+- Change default progress mode to demand ([#351](https://github.com/vbsamuel/timely-dataflow/pull/351))
+- add ProgressMode documentation
+- Provide for worker-configuration parameters ([#350](https://github.com/vbsamuel/timely-dataflow/pull/350))
+- Bump to latest crossbeam-channel ([#349](https://github.com/vbsamuel/timely-dataflow/pull/349))
+- Provide stream functions to handle Result streams ([#348](https://github.com/vbsamuel/timely-dataflow/pull/348))
+- Documentation improvements ([#343](https://github.com/vbsamuel/timely-dataflow/pull/343))
+- add a convenience function to make named dataflows with otherwise default arguments ([#342](https://github.com/vbsamuel/timely-dataflow/pull/342))
+- correct spelling ([#339](https://github.com/vbsamuel/timely-dataflow/pull/339))
+- Allow a Duration offset to logging times ([#337](https://github.com/vbsamuel/timely-dataflow/pull/337))
+- Use crossbeam-channel instead of std::sync::mpsc ([#335](https://github.com/vbsamuel/timely-dataflow/pull/335))
+- relax debug test ([#331](https://github.com/vbsamuel/timely-dataflow/pull/331))
+- Update ok_err.rs ([#329](https://github.com/vbsamuel/timely-dataflow/pull/329))
+- Merge branch 'master' of github.com:TimelyDataflow/timely-dataflow
+- add OkErr for demux
+- Merge branch 'master' of github.com:TimelyDataflow/timely-dataflow
+- generalize build
+- quick bugfix
+- Add PartialOrder impls ([#322](https://github.com/vbsamuel/timely-dataflow/pull/322))
+- add region_named region constructor
+- Make crate paths absolute
+- prepare for schedulers
+- Derive Clone and Debug for CapabilitySet
+- Add deref (with target &[Capability<T>]) and from_elem to CapabilitySet
+- Implement CapabilityTrait for ActivateCapability
+- Move ActivateCapability out of unordered_input module
+- Fix grammar of main module docstring
+- tidy
+- delete deprecated files
+- :minimum()
+- Pre-allocate hash map
+- Improve `is_acyclic`.
+- bump minor version
+- Merge pull request #311 from TimelyDataflow/fix_293
+- Merge pull request #310 from TimelyDataflow/fix_253
+- Document `connection` arguments.
+- Merge branch 'master' of github.com:TimelyDataflow/timely-dataflow
+- release 0.11
+- Merge pull request #297 from d-e-s-o/topic/bump-abomonation-derive
+- change fn to fnmut
+- Improve `timely::execute` documentation.
+- Merge pull request #290 from d-e-s-o/topic/fix-readme
+- address underflow
+- introduce delayed activations
+- Add interfaces for activating across thread boundaries
+- Merge pull request #285 from TimelyDataflow/progress_tidy
+- tidying up progress
+- add extend, bump abom
+- Merge pull request #276 from TimelyDataflow/builder_simplication
+- add 128bit orders
+- Merge pull request #262 from antiguru/rust_128
+- v0.10 release
+- Merge pull request #271 from TimelyDataflow/mutable_exchange
+- Mutable Exchange
+- simplify park
+- log park and unpark
+- don't park if no dataflows
+- Merge pull request #266 from TimelyDataflow/stream_concatenate
+- add Concatenate for streams
+- reorg to use Cargo workspaces
+- update links based on ownership
+- Fix second example in README.md
+- Remove travis-cargo from .travis.yml, publish mdbook on gh-pages
+- normalize final newline
+- update contributions
+- readme update
+- Update README.md
+- Updated intro example code in README to use 'dataflow' instead of 'scoped' to prevent a compile error when playing along at home
+- corrected example
+- corrected example
+- updated with sassier introduction
+- completely unclear what changed
+- improved text
+- typos
+- updated example text to be more interesting
+- use new index, input methods to make example smoother
+- updated examples
+- more examples and links
+- more examples and links
+- more examples and links
+- updating examples with .unwrap()
+- Fix example output
+- updated open problems
+- updated project ideas
+- open problem updated
+- various inline directives to support constant prop
+- typo
+- updated examples
+- updates
+- readme
+- documentation edits
+- readme
+- updated readme
+- more documentation
+- documentation
+- update example
+- update example to reflect new interfaces
+- tweaks
+- tweaks
+- updated examples, readme
+- text
+- updated example
+- updated README
+- updated readme
+- updated readme
+- updated readme
+- updated readme
+- updated readme
+- Made Scope implementations take slices instead of vectors when applicable. Previously, the implementations were just expected to avoid deleting any inputs or changing the length of the vectors - this is now enforced by the types.
+- Observer -> associated types; ICEs at the moment.
+- typo
+- updated intro text to be friendlier
+- updated readme; better error in command.rs
+- updated readme.md
+- Removed Clone trait from Graph to help rustc out (false positive finding non-object-safe .clone() method)
+- Added example execution
+- Added starting out section
+- reformatted README.md
+- reformatted README.md
+- Initial commit
+
 ## [0.19.0](https://github.com/TimelyDataflow/timely-dataflow/compare/timely-v0.18.1...timely-v0.19.0) - 2025-02-28
 
 ### Other
